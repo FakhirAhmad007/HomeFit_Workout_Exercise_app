@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "458217838883",
+    "project_id": "fitpulse-6d8df",
+    "storage_bucket": "fitpulse-6d8df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458217838883:android:ebc7585e49813301799496",
+        "android_client_info": {
+          "package_name": "com.example.fitpulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqAHUya-UUf-2PhM9JN9vNA6iSEZejMr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458217838883:android:1a982751d61e45e1799496",
+        "android_client_info": {
+          "package_name": "com.fakhir.fitpulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqAHUya-UUf-2PhM9JN9vNA6iSEZejMr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
